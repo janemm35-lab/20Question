@@ -1,0 +1,17 @@
+{
+  "name": "20question",
+  "version": "1.0.0",
+  "description": "A 20 Questions game web application",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Web build completed' && echo 'Open index.html in your browser to play'",
+    "start": "python3 -m http.server 8000 --directory ."
+  },
+  "keywords": [
+    "game",
+    "questions",
+    "web"
+  ],
+  "author": "",
+  "license": "MIT"
+}
